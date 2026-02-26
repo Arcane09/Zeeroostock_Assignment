@@ -1,0 +1,24 @@
+{
+  "name": "inventory-search-system",
+  "version": "1.0.0",
+  "description": "Production-grade Inventory Search & Inventory Database system (Node.js, Express, Mongoose, MongoDB, React, Vite, Tailwind).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:server": "node ./backend/src/server.js",
+    "dev:client": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "seed": "node ./backend/seed/seed.js",
+    "start": "NODE_ENV=production node ./backend/src/server.js",
+    "lint": "echo \"No root lint configured\""
+  },
+  "dependencies": {
+    "concurrently": "^9.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.7.0"
+  }
+}
+
